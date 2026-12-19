@@ -24,6 +24,8 @@ jobs:
           max_post_count: "5"
           feed_list: "https://info.chwmwh.cn/index.php/feed/"
           template: "- [$title]($url) ($date)\n"
+          committer_username: "zero_K"
+          committer_email: "3485581538@qq.com"
 
       # 拉取 AI 圈新闻
       - name: Update AI News
@@ -33,3 +35,5 @@ jobs:
           max_post_count: "5"
           feed_list: "https://huggingface.co/blog/feed.xml,https://hnrss.org/frontpage?q=AI"
           template: "- [$title]($url) ($date)\n"
+          committer_username: "zero_K"
+          committer_email: "3485581538@qq.com"
