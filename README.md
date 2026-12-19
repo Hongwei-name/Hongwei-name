@@ -19,9 +19,23 @@
 <h3 align="center">📝 我的最新文章</h3>
 
 <!-- BLOG-POST-LIST:START -->
+<p align="center">
+  <a href="https://info.chwmwh.cn/index.php/archives/10/"><img src="./profile-cards/blog-1.svg" alt="从零认识 Redis：为什么它成了后端架构的“标配”？" /></a><br/>
+  <a href="https://info.chwmwh.cn/index.php/archives/9/"><img src="./profile-cards/blog-2.svg" alt="iPhone 微信 PDF 白屏，踩了增量修订的坑" /></a><br/>
+  <a href="https://info.chwmwh.cn/index.php/archives/8/"><img src="./profile-cards/blog-3.svg" alt="MinIO 本地安装与配置" /></a><br/>
+  <a href="https://info.chwmwh.cn/index.php/archives/7/"><img src="./profile-cards/blog-4.svg" alt="Notion安装使用教程" /></a><br/>
+  <a href="https://info.chwmwh.cn/index.php/archives/6/"><img src="./profile-cards/blog-5.svg" alt="Git使用教程" /></a><br/>
+</p>
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="center">🤖 AI 圈速递</h3>
 
 <!-- AI-NEWS-LIST:START -->
+<p align="center">
+  <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"><img src="./profile-cards/ai-1.svg" alt="Expanding our safeguards on AI research" /></a><br/>
+  <a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"><img src="./profile-cards/ai-2.svg" alt="Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters" /></a><br/>
+  <a href="https://huggingface.co/blog/qwen4-harness-adapters"><img src="./profile-cards/ai-3.svg" alt="The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level" /></a><br/>
+  <a href="https://huggingface.co/blog/allenai/molmo3-vllm"><img src="./profile-cards/ai-4.svg" alt="Adding segmentation and text-free pointing to vLLM for Molmo 3" /></a><br/>
+  <a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"><img src="./profile-cards/ai-5.svg" alt="Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch" /></a><br/>
+</p>
 <!-- AI-NEWS-LIST:END -->
