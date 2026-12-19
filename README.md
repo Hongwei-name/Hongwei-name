@@ -1,41 +1,18 @@
-<div align="center">
+# 嘿，我是 Hongwei！很高兴认识你 👋
 
-# Hi there, I'm Hongwei 👋
-
-**Full-Stack Developer · Automation & Tooling Enthusiast**
-
-![Profile Views](https://komarev.com/ghpvc/?username=Hongwei-name&label=Profile%20views&color=0e75b6&style=flat-square)
-
-</div>
-
----
-
-### 🧑‍💻 About Me
-- 🔭 目前主要做全栈开发与效率小工具折腾
-- 🌱 持续学习后端架构、自动化与好玩的技术
-- 💬 欢迎交流开发、工具链与开源项目
-- 📫 联系我：`your-email@example.com`
-
-### 🛠️ Tech Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-</p>
-
-### 📊 GitHub Stats
 <p align="center">
-  <img src="./profile/stats.svg" alt="GitHub Stats" height="165" />
-  <img src="./profile/top-langs.svg" alt="Top Languages" height="165" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FFFFFF&background=111111&center=true&vCenter=true&width=750&height=160&lines=System.out.println(%22%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF+Hongwei%22)%3B;console.log(%22%E5%85%A8%E6%A0%88%E5%BC%80%E5%8F%91+%7C+%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E5%85%B7%E6%8A%98%E8%85%BE%22)%3B" alt="Typing SVG" />
 </p>
 
-### 💻 Weekly Coding Stats
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
+<h3 align="center">关于我</h3>
 
-### 📝 Latest Posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+- 💻 热爱全栈开发，平时主要折腾后端服务、Web 应用与效率小工具。
+- 📚 持续学习新技术，喜欢把想法做成能直接解决问题的实用程序。
+- 🤝 欢迎交流和参与各类开源项目，尤其是自动化、工具链与开发效率方向。
+- 🎮 闲暇时间喜欢捣鼓有意思的技术玩意儿，给新项目寻找灵感。
+
+<h3 align="center">我的统计</h3>
+
+<p align="center">
+  <img src="./profile-summary-card-output/radical/0-profile-details.svg" alt="Profile Details" />
+</p>
