@@ -20,3 +20,25 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
+
+      - name: Translate card text to Chinese
+        run: |
+          git pull origin main
+          FILE="profile-summary-card-output/radical/0-profile-details.svg"
+          sed -i 's/Contributions on GitHub/次 GitHub 贡献/g' "$FILE"
+          sed -i 's/Public Repos/个公开仓库/g' "$FILE"
+          sed -i 's/Private Repos/个私有仓库/g' "$FILE"
+          sed -i 's/contributions in the last year/近一年贡献/g' "$FILE"
+          sed -i 's/Joined GitHub /加入 GitHub /g' "$FILE"
+          sed -i 's/ years ago/ 年/g' "$FILE"
+          sed -i 's/ year ago/ 年/g' "$FILE"
+          sed -i 's/ months ago/ 个月/g' "$FILE"
+          sed -i 's/ month ago/ 个月/g' "$FILE"
+
+      - name: Update commit author to zero_K
+        run: |
+          git config user.name "zero_K"
+          git config user.email "3485581538@qq.com"
+          git add profile-summary-card-output/
+          git commit --amend --author="zero_K <3485581538@qq.com>" --no-edit || git commit -m "chore: translate profile summary card"
+          git push origin main --force
