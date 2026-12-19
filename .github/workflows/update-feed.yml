@@ -10,30 +10,28 @@ permissions:
   contents: write
 
 jobs:
-  update-feed:
+  update-cards:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # 拉取你的 Typecho 博客文章
-      - name: Update My Blog Posts
-        uses: gautamkrishnar/blog-post-workflow@v1
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          comment_tag_name: "BLOG-POST-LIST"
-          max_post_count: "5"
-          feed_list: "https://info.chwmwh.cn/index.php/feed/"
-          template: "- [$title]($url) ($date)\n"
-          committer_username: "zero_K"
-          committer_email: "3485581538@qq.com"
+          python-version: "3.11"
 
-      # 拉取 AI 圈新闻
-      - name: Update AI News
-        uses: gautamkrishnar/blog-post-workflow@v1
-        with:
-          comment_tag_name: "AI-NEWS-LIST"
-          max_post_count: "5"
-          feed_list: "https://huggingface.co/blog/feed.xml,https://hnrss.org/frontpage?q=AI"
-          template: "- [$title]($url) ($date)\n"
-          committer_username: "zero_K"
-          committer_email: "3485581538@qq.com"
+      - name: Generate SVG cards and update README
+        run: python .github/scripts/generate_cards.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "zero_K"
+          git config user.email "3485581538@qq.com"
+          git add README.md profile-cards/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update blog & AI news cards"
+            git push
+          fi
