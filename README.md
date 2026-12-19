@@ -16,3 +16,13 @@
 <p align="center">
   <img src="./profile-summary-card-output/radical/0-profile-details.svg" alt="Profile Details" />
 </p>
+<h3 align="center">📝 我的最新文章</h3>
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+<h3 align="center">🤖 AI 圈速递</h3>
+
+<!-- AI-NEWS-LIST:START -->
+<!-- AI-NEWS-LIST:END -->
+
