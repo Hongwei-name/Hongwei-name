@@ -18,8 +18,7 @@
 </p>
 <h3 align="center">📝 我的最新文章</h3>
 
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [从零认识 Redis：为什么它成了后端架构的“标配”？](https://info.chwmwh.cn/index.php/archives/10/) (Thu Dec 17 2026 4:23 AM)- [iPhone 微信 PDF 白屏，踩了增量修订的坑](https://info.chwmwh.cn/index.php/archives/9/) (Fri Dec 11 2026 7:45 AM)- [MinIO 本地安装与配置](https://info.chwmwh.cn/index.php/archives/8/) (Mon Nov 16 2026 4:06 AM)- [Notion安装使用教程](https://info.chwmwh.cn/index.php/archives/7/) (Fri Nov 06 2026 8:50 AM)- [Git使用教程](https://info.chwmwh.cn/index.php/archives/6/) (Fri Nov 06 2026 3:55 AM)<!-- BLOG-POST-LIST:END -->
 
 <h3 align="center">🤖 AI 圈速递</h3>
 
