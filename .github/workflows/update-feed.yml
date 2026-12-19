@@ -23,13 +23,13 @@ jobs:
           comment_tag_name: "BLOG-POST-LIST"
           max_post_count: "5"
           feed_list: "https://info.chwmwh.cn/index.php/feed/"
-          template: "- [$title]($url) ($date)"
+          template: "- [$title]($url) ($date)\n"
 
-      # 拉取 AI 圈新闻（不需要的话可以把这段整块删掉）
+      # 拉取 AI 圈新闻
       - name: Update AI News
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           comment_tag_name: "AI-NEWS-LIST"
           max_post_count: "5"
           feed_list: "https://huggingface.co/blog/feed.xml,https://hnrss.org/frontpage?q=AI"
-          template: "- [$title]($url) ($date)"
+          template: "- [$title]($url) ($date)\n"
