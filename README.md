@@ -32,10 +32,10 @@
 
 <!-- AI-NEWS-LIST:START -->
 <p align="center">
-  <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"><img src="./profile-cards/ai-1.svg" alt="Expanding our safeguards on AI research" /></a><br/>
-  <a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"><img src="./profile-cards/ai-2.svg" alt="Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters" /></a><br/>
-  <a href="https://huggingface.co/blog/qwen4-harness-adapters"><img src="./profile-cards/ai-3.svg" alt="The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level" /></a><br/>
-  <a href="https://huggingface.co/blog/allenai/molmo3-vllm"><img src="./profile-cards/ai-4.svg" alt="Adding segmentation and text-free pointing to vLLM for Molmo 3" /></a><br/>
-  <a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"><img src="./profile-cards/ai-5.svg" alt="Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch" /></a><br/>
+  <a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"><img src="./profile-cards/ai-1.svg" alt="Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters" /></a><br/>
+  <a href="https://huggingface.co/blog/qwen4-harness-adapters"><img src="./profile-cards/ai-2.svg" alt="The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level" /></a><br/>
+  <a href="https://huggingface.co/blog/allenai/molmo3-vllm"><img src="./profile-cards/ai-3.svg" alt="Adding segmentation and text-free pointing to vLLM for Molmo 3" /></a><br/>
+  <a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"><img src="./profile-cards/ai-4.svg" alt="Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch" /></a><br/>
+  <a href="https://huggingface.co/blog/mapping-evaluation-ecosystem"><img src="./profile-cards/ai-5.svg" alt="Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness" /></a><br/>
 </p>
 <!-- AI-NEWS-LIST:END -->
