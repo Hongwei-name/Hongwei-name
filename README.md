@@ -32,10 +32,10 @@
 
 <!-- AI-NEWS-LIST:START -->
 <p align="center">
-  <a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"><img src="./profile-cards/ai-1.svg" alt="Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters" /></a><br/>
-  <a href="https://huggingface.co/blog/qwen4-harness-adapters"><img src="./profile-cards/ai-2.svg" alt="The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level" /></a><br/>
-  <a href="https://huggingface.co/blog/allenai/molmo3-vllm"><img src="./profile-cards/ai-3.svg" alt="Adding segmentation and text-free pointing to vLLM for Molmo 3" /></a><br/>
-  <a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"><img src="./profile-cards/ai-4.svg" alt="Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch" /></a><br/>
-  <a href="https://huggingface.co/blog/mapping-evaluation-ecosystem"><img src="./profile-cards/ai-5.svg" alt="Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness" /></a><br/>
+  <a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"><img src="./profile-cards/ai-1.svg" alt="EY study finds AI value is lost where work hasn’t been redesigned" /></a><br/>
+  <a href="https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"><img src="./profile-cards/ai-2.svg" alt="OpenAI halts AI experiment after agents begin pursuing own goals" /></a><br/>
+  <a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"><img src="./profile-cards/ai-3.svg" alt="Anthropic to block Claude from being used to pretrain new AI models" /></a><br/>
+  <a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"><img src="./profile-cards/ai-4.svg" alt="Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters" /></a><br/>
+  <a href="https://huggingface.co/blog/qwen4-harness-adapters"><img src="./profile-cards/ai-5.svg" alt="The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level" /></a><br/>
 </p>
 <!-- AI-NEWS-LIST:END -->
