@@ -32,10 +32,10 @@
 
 <!-- AI-NEWS-LIST:START -->
 <p align="center">
-  <a href="https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf"><img src="./profile-cards/ai-1.svg" alt="JP Morgan AI Tracker report [pdf]" /></a><br/>
-  <a href="https://news.ycombinator.com/item?id=51016411"><img src="./profile-cards/ai-2.svg" alt="Cloudflare&#x27;s Responsible AI page stops saying they don&#x27;t train LLMs on your data" /></a><br/>
-  <a href="https://mistral.ai/news/mistral-discovery/"><img src="./profile-cards/ai-3.svg" alt="Mistral Discovery: Frontier AI in the hands of scientists" /></a><br/>
-  <a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2"><img src="./profile-cards/ai-4.svg" alt="Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters" /></a><br/>
-  <a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"><img src="./profile-cards/ai-5.svg" alt="From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano" /></a><br/>
+  <a href="https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"><img src="./profile-cards/ai-1.svg" alt="Firecracker vs. GVisor for AI Agent Sandboxes" /></a><br/>
+  <a href="https://www.adriankrebs.ch/hn-lab-sentiment/"><img src="./profile-cards/ai-2.svg" alt="Show HN: Tracking HN sentiment on AI labs and their models" /></a><br/>
+  <a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2"><img src="./profile-cards/ai-3.svg" alt="Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters" /></a><br/>
+  <a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"><img src="./profile-cards/ai-4.svg" alt="From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano" /></a><br/>
+  <a href="https://huggingface.co/blog/qwen4-harness-adapters"><img src="./profile-cards/ai-5.svg" alt="The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level" /></a><br/>
 </p>
 <!-- AI-NEWS-LIST:END -->
