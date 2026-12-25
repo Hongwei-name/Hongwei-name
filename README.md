@@ -32,8 +32,8 @@
 
 <!-- AI-NEWS-LIST:START -->
 <p align="center">
-  <a href="https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"><img src="./profile-cards/ai-1.svg" alt="Firecracker vs. GVisor for AI Agent Sandboxes" /></a><br/>
-  <a href="https://www.adriankrebs.ch/hn-lab-sentiment/"><img src="./profile-cards/ai-2.svg" alt="Show HN: Tracking HN sentiment on AI labs and their models" /></a><br/>
+  <a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"><img src="./profile-cards/ai-1.svg" alt="Jensen Huang says Nvidia will now be a frontier AI model company" /></a><br/>
+  <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"><img src="./profile-cards/ai-2.svg" alt="Open-source AI backers are organizing for a Washington fight" /></a><br/>
   <a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2"><img src="./profile-cards/ai-3.svg" alt="Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters" /></a><br/>
   <a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"><img src="./profile-cards/ai-4.svg" alt="From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano" /></a><br/>
   <a href="https://huggingface.co/blog/qwen4-harness-adapters"><img src="./profile-cards/ai-5.svg" alt="The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level" /></a><br/>
