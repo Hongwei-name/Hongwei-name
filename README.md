@@ -32,10 +32,10 @@
 
 <!-- AI-NEWS-LIST:START -->
 <p align="center">
-  <a href="https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/"><img src="./profile-cards/ai-1.svg" alt="How Google builds a data center supply chain AI platform with ADK and MCP" /></a><br/>
-  <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"><img src="./profile-cards/ai-2.svg" alt="Open-source AI backers are organizing for a Washington fight" /></a><br/>
-  <a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2"><img src="./profile-cards/ai-3.svg" alt="Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters" /></a><br/>
-  <a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"><img src="./profile-cards/ai-4.svg" alt="From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano" /></a><br/>
-  <a href="https://huggingface.co/blog/qwen4-harness-adapters"><img src="./profile-cards/ai-5.svg" alt="The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level" /></a><br/>
+  <a href="https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"><img src="./profile-cards/ai-1.svg" alt="Intel GPU D270: Software Ready for Evolving AI Models" /></a><br/>
+  <a href="https://osaidefense.org/"><img src="./profile-cards/ai-2.svg" alt="OSAI Defense: AI You Control, Not AI That Controls You" /></a><br/>
+  <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap"><img src="./profile-cards/ai-3.svg" alt="Frontier AI arrives in laptop-sized open models approximately 11 months later" /></a><br/>
+  <a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2"><img src="./profile-cards/ai-4.svg" alt="Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters" /></a><br/>
+  <a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"><img src="./profile-cards/ai-5.svg" alt="From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano" /></a><br/>
 </p>
 <!-- AI-NEWS-LIST:END -->
