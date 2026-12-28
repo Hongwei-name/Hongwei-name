@@ -32,10 +32,10 @@
 
 <!-- AI-NEWS-LIST:START -->
 <p align="center">
-  <a href="https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"><img src="./profile-cards/ai-1.svg" alt="Intel GPU D270: Software Ready for Evolving AI Models" /></a><br/>
-  <a href="https://osaidefense.org/"><img src="./profile-cards/ai-2.svg" alt="OSAI Defense: AI You Control, Not AI That Controls You" /></a><br/>
-  <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap"><img src="./profile-cards/ai-3.svg" alt="Frontier AI arrives in laptop-sized open models approximately 11 months later" /></a><br/>
-  <a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2"><img src="./profile-cards/ai-4.svg" alt="Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters" /></a><br/>
-  <a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"><img src="./profile-cards/ai-5.svg" alt="From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano" /></a><br/>
+  <a href="https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"><img src="./profile-cards/ai-1.svg" alt="AI in 2050: Three obsessions and a utopia" /></a><br/>
+  <a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share"><img src="./profile-cards/ai-2.svg" alt="Nvidia&#x27;s AI chips use 6–9% of world EUV capacity, up from 1% in 2023" /></a><br/>
+  <a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2"><img src="./profile-cards/ai-3.svg" alt="Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters" /></a><br/>
+  <a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"><img src="./profile-cards/ai-4.svg" alt="From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano" /></a><br/>
+  <a href="https://huggingface.co/blog/qwen4-harness-adapters"><img src="./profile-cards/ai-5.svg" alt="The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level" /></a><br/>
 </p>
 <!-- AI-NEWS-LIST:END -->
