@@ -30,8 +30,8 @@ jobs:
           git config user.email "3485581538@qq.com"
           git add README.md profile-cards/
           if git diff --cached --quiet; then
-            echo "No changes to commit."
+            echo "没有需要提交的更改。"
           else
-            git commit -m "chore: update blog & AI news cards"
+            git commit -m "更新博客与 AI 资讯卡片"
             git push
           fi
