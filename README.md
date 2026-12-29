@@ -32,10 +32,10 @@
 
 <!-- AI-NEWS-LIST:START -->
 <p align="center">
-  <a href="https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"><img src="./profile-cards/ai-1.svg" alt="AI in 2050: Three obsessions and a utopia" /></a><br/>
-  <a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share"><img src="./profile-cards/ai-2.svg" alt="Nvidia&#x27;s AI chips use 6–9% of world EUV capacity, up from 1% in 2023" /></a><br/>
-  <a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2"><img src="./profile-cards/ai-3.svg" alt="Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters" /></a><br/>
-  <a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"><img src="./profile-cards/ai-4.svg" alt="From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano" /></a><br/>
-  <a href="https://huggingface.co/blog/qwen4-harness-adapters"><img src="./profile-cards/ai-5.svg" alt="The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level" /></a><br/>
+  <a href="https://emeraldbook.org/news/dec-2526-2/"><img src="./profile-cards/ai-1.svg" alt="Every &quot;rogue AI&quot; incident was prompted to go rogue" /></a><br/>
+  <a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2"><img src="./profile-cards/ai-2.svg" alt="Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters" /></a><br/>
+  <a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"><img src="./profile-cards/ai-3.svg" alt="From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano" /></a><br/>
+  <a href="https://huggingface.co/blog/qwen4-harness-adapters"><img src="./profile-cards/ai-4.svg" alt="The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level" /></a><br/>
+  <a href="https://huggingface.co/blog/allenai/molmo3-vllm"><img src="./profile-cards/ai-5.svg" alt="Adding segmentation and text-free pointing to vLLM for Molmo 3" /></a><br/>
 </p>
 <!-- AI-NEWS-LIST:END -->
