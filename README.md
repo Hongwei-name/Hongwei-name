@@ -32,7 +32,7 @@
 
 <!-- AI-NEWS-LIST:START -->
 <p align="center">
-  <a href="https://emeraldbook.org/news/dec-2526-2/"><img src="./profile-cards/ai-1.svg" alt="Every &quot;rogue AI&quot; incident was prompted to go rogue" /></a><br/>
+  <a href="https://github.com/colombo-77/trapman"><img src="./profile-cards/ai-1.svg" alt="Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX" /></a><br/>
   <a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2"><img src="./profile-cards/ai-2.svg" alt="Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters" /></a><br/>
   <a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"><img src="./profile-cards/ai-3.svg" alt="From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano" /></a><br/>
   <a href="https://huggingface.co/blog/qwen4-harness-adapters"><img src="./profile-cards/ai-4.svg" alt="The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level" /></a><br/>
