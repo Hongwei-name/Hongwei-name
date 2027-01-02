@@ -32,10 +32,10 @@
 
 <!-- AI-NEWS-LIST:START -->
 <p align="center">
-  <a href="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"><img src="./profile-cards/ai-1.svg" alt="Honest errors or fraud? AI audits of scientific papers raise host of questions" /></a><br/>
-  <a href="https://huggingface.co/blog/agentic-resource-discovery"><img src="./profile-cards/ai-2.svg" alt="Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&#x27;s Open Data" /></a><br/>
-  <a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2"><img src="./profile-cards/ai-3.svg" alt="Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters" /></a><br/>
-  <a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"><img src="./profile-cards/ai-4.svg" alt="From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano" /></a><br/>
-  <a href="https://huggingface.co/blog/qwen4-harness-adapters"><img src="./profile-cards/ai-5.svg" alt="The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level" /></a><br/>
+  <a href="https://arxiv.org/abs/2612.49265"><img src="./profile-cards/ai-1.svg" alt="Detecting speech without AI in just 18 KiB of C" /></a><br/>
+  <a href="https://timjansen.id/p/feed/post/21"><img src="./profile-cards/ai-2.svg" alt="The frustrations of Show HN in the AI age" /></a><br/>
+  <a href="https://news.ycombinator.com/item?id=51147014"><img src="./profile-cards/ai-3.svg" alt="Ask HN: What tools are you using to avoid AI lock in?" /></a><br/>
+  <a href="https://news.ycombinator.com/item?id=51146328"><img src="./profile-cards/ai-4.svg" alt="Ask HN: What career will you switch to when AI replaces developers?" /></a><br/>
+  <a href="https://huggingface.co/blog/agentic-resource-discovery"><img src="./profile-cards/ai-5.svg" alt="Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&#x27;s Open Data" /></a><br/>
 </p>
 <!-- AI-NEWS-LIST:END -->
